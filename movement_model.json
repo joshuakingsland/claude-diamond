@@ -1,6 +1,6 @@
 {
   "version": "full-game-24h-close-probe-v1",
-  "repository_revision": "cef9e1c648d7",
+  "repository_revision": "48f1514f5908",
   "source_protocol": "full-game-entry-close-v2",
   "source_protocol_hash": "a87c9f6017d92a79",
   "target": "24h_entry_to_20m_close",
